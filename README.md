@@ -1,3 +1,5 @@
+<p align="center"><a href="https://smileloveme.net/"><img src="./assets/studio-hero-banner.png" alt="SmileLoveMe Studio" width="100%" /></a></p>
+
 # SmileLoveMe Studio — Official Windows Release Hub
 
 Official distribution, SHA-256 verification ledger, and documentation hub for **[Nature21](https://smileloveme.net/nature21/)** and **[SaverPlanet](https://smileloveme.net/saverplanet/)** — 100% free, zero-admin Windows 10 & 11 (64-bit) desktop utilities by **[SmileLoveMe Studio](https://smileloveme.net/)**.
