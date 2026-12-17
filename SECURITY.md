@@ -26,4 +26,4 @@ Get-FileHash .\SaverPlanet-2.1.10-Desktop-Win64-Setup.zip -Algorithm SHA256
 
 ## Reporting a Security Concern
 
-If you discover a security issue or suspect a tampered installer hosted outside `https://smileloveme.net` or `github.com/trungdungalpha/smileloveme-studio`, please report it privately via [https://smileloveme.net/contact/](https://smileloveme.net/contact/) or email `admin@smileloveme.net`. We respond promptly and publish fixes transparently in our release changelog.
+If you discover a security issue or suspect a tampered installer hosted outside `https://smileloveme.net` or `github.com/smileloveme/smileloveme-studio`, please report it privately via [https://smileloveme.net/contact/](https://smileloveme.net/contact/) or email `admin@smileloveme.net`. We respond promptly and publish fixes transparently in our release changelog.

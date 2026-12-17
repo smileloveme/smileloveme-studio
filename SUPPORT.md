@@ -11,7 +11,7 @@ Need help with **Nature21 (`v2.0.16`)** or **SaverPlanet (`v2.1.10`)**?
 - **Why does Windows SmartScreen show an unrecognized publisher notice on newly released versions?**
   SmartScreen builds reputation per installer binary hash over time. Always verify the exact SHA-256 hash matches [https://smileloveme.net/app-releases/](https://smileloveme.net/app-releases/) or install via Scoop / Microsoft WinGet.
 - **Can I report a laptop model whose temperature or RAM sensor reads N/A?**
-  Yes! Open an [Issue](https://github.com/trungdungalpha/smileloveme-studio/issues) with your laptop brand/model and CPU/GPU name (no personal data needed) and we will inspect adding native user-mode support.
+  Yes! Open an [Issue](https://github.com/smileloveme/smileloveme-studio/issues) with your laptop brand/model and CPU/GPU name (no personal data needed) and we will inspect adding native user-mode support.
 
 ## Official Links
 

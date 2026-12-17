@@ -11,12 +11,12 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 | **Nature21** | `v2.0.16` | `49.98 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `b0a0d92baa5aa1e498fc962bbde0111d83c53c445cbf507ab6c4677cbf908563` |
 | **SaverPlanet** | `v2.1.10` | `50.44 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `ab25b7e406cff9ab56019a34ec354c9dd90be94bd0720389d3180c07f159cf32` |
 
-Mirrored installers are also attached directly to [GitHub Releases](https://github.com/trungdungalpha/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/trungdungalpha/scoop-smileloveme)).
+Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
 ## Install via Scoop
 
 ```powershell
-scoop bucket add smileloveme https://github.com/trungdungalpha/scoop-smileloveme
+scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
 ```
 
