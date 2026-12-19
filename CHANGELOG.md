@@ -6,7 +6,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.0.16` (Latest)
+### `v2.0.17` (Latest)
 - **Full-Surface Apple Light Liquid-Glass Workspace:** Unified frosted glass titlebar, sidebar, banners, and cards with crisp vector SVG icons and `<1 ms` Liquid Glass / Classic header toggle pill.
 - **Hardened Quiet System Tray Startup:** Zero-flash `--minimized` startup and reliable ~9 MB Deep Tray Hibernate.
 
@@ -19,7 +19,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.1.10` (Latest)
+### `v2.1.11` (Latest)
 - **Native Intel IGCL Non-Admin Thermals (`ControlLib.dll`):** Automatically discovers signed Intel Graphics Control Library from `System32` or active Intel DCH DriverStore packages to monitor Intel Iris Xe, Core Ultra, and Intel Arc GPU temperatures, load, and VRAM with zero UAC prompts.
 - **Monolithic Intel SoC Die Mapping:** Uses hardware integrated-adapter flags to surface shared Intel SoC die temperature cleanly on OEM laptops where ACPI thermal zones are locked, while isolating discrete Intel Arc dGPUs.
 - **Complete Tri-Vendor Non-Admin Coverage:** Unifies NVIDIA, AMD Ryzen/Radeon ADL, Intel IGCL, ACPI/PDH, and NVMe S.M.A.R.T. thermal sensors across modern Windows 10/11 laptops and desktops.

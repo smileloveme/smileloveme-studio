@@ -8,8 +8,8 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.0.16` | `49.98 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `b0a0d92baa5aa1e498fc962bbde0111d83c53c445cbf507ab6c4677cbf908563` |
-| **SaverPlanet** | `v2.1.10` | `50.44 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `ab25b7e406cff9ab56019a34ec354c9dd90be94bd0720389d3180c07f159cf32` |
+| **Nature21** | `v2.0.17` | `50.09 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `cbe836d80e9d0648e1af91c9b3ced26a294573500b11973c5e59b61272580055` |
+| **SaverPlanet** | `v2.1.11` | `50.55 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `b0967873da017677ba8a0bedf52af8ffd069d28a03384f5a67831d36d0fd896b` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
@@ -23,21 +23,21 @@ scoop install nature21 saverplanet
 ## Verify Installer SHA-256 on Windows
 
 ```powershell
-Get-FileHash .\Nature21-2.0.16-Desktop-Win64-Setup.zip -Algorithm SHA256
-Get-FileHash .\SaverPlanet-2.1.10-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\Nature21-2.0.17-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\SaverPlanet-2.1.11-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
 Compare the output against the checksums above or the live ledger at [https://smileloveme.net/app-releases/](https://smileloveme.net/app-releases/).
 
 ## Key Highlights
 
-### Nature21 `v2.0.16`
+### Nature21 `v2.0.17`
 - **4K UHD Multi-Monitor Wallpapers:** Curated nature, dark OLED, NASA Space, fine art, and personal folder collections with per-monitor assignment and per-tab auto-shuffle schedules.
 - **Adaptive Windows 11 Accent Tint:** Harmonizes desktop accents with each active wallpaper automatically.
 - **30,000+ Global FM Radio & Ambient Mixer:** Stream worldwide FM stations with 4 EQ presets and layer local rain, ocean, or forest focus audio.
 - **20-20-20 Eye-Care & Pomodoro Focus:** Gentle non-intrusive floating Live Bar reminders, 4-7-8 breathing timer, and ~9 MB Deep Tray Hibernate.
 
-### SaverPlanet `v2.1.10`
+### SaverPlanet `v2.1.11`
 - **24/7 Eco Power Autopilot & Smart Game Guard:** Automatically reduces idle desktop wattage by 15-30 W while instantly restoring full clocks during fullscreen games and heavy renders.
 - **Tri-Vendor Non-Admin Thermals:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), ACPI/PDH, and NVMe S.M.A.R.T. sensors with zero UAC prompts.
 - **Used-PC Buyer Forensics Studio:** 23 ms Win32 Battery IOCTL wear/cycle count, SMBIOS Type 16/17 soldered vs. socketed RAM slot detection, EDID display panel audit, dead-pixel & 68-key keyboard tests, and offline HTML inspection reports.
