@@ -8,8 +8,8 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.0.17` | `50.09 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `cbe836d80e9d0648e1af91c9b3ced26a294573500b11973c5e59b61272580055` |
-| **SaverPlanet** | `v2.1.11` | `50.55 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `b0967873da017677ba8a0bedf52af8ffd069d28a03384f5a67831d36d0fd896b` |
+| **Nature21** | `v2.0.18` | `50.15 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `0a7cf4da2d859f4892c3a6c11e93957fe77a3a289bc9b0718a30f81b5f3f5477` |
+| **SaverPlanet** | `v2.2.0` | `50.64 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `4e901902d2542c22d3e530ff62329059049096245bbb2925386681719395d864` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
@@ -23,25 +23,24 @@ scoop install nature21 saverplanet
 ## Verify Installer SHA-256 on Windows
 
 ```powershell
-Get-FileHash .\Nature21-2.0.17-Desktop-Win64-Setup.zip -Algorithm SHA256
-Get-FileHash .\SaverPlanet-2.1.11-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\Nature21-2.0.18-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\SaverPlanet-2.2.0-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
 Compare the output against the checksums above or the live ledger at [https://smileloveme.net/app-releases/](https://smileloveme.net/app-releases/).
 
 ## Key Highlights
 
-### Nature21 `v2.0.17`
-- **4K UHD Multi-Monitor Wallpapers:** Curated nature, dark OLED, NASA Space, fine art, and personal folder collections with per-monitor assignment and per-tab auto-shuffle schedules.
-- **Adaptive Windows 11 Accent Tint:** Harmonizes desktop accents with each active wallpaper automatically.
-- **30,000+ Global FM Radio & Ambient Mixer:** Stream worldwide FM stations with 4 EQ presets and layer local rain, ocean, or forest focus audio.
-- **20-20-20 Eye-Care & Pomodoro Focus:** Gentle non-intrusive floating Live Bar reminders, 4-7-8 breathing timer, and ~9 MB Deep Tray Hibernate.
+### Nature21 `v2.0.18`
+- **Now Showing Trail, 1-Click Shuffle & 10K Duplicate-Free Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 deduplicated wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
+- **Headphone-Ready Radio Studio with True 3-Band EQ:** Real-time Warm Lo-Fi, Deep Bass & Crisp Vocal EQ across 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake mode.
+- **20-20-20 Eye-Care, Pomodoro & 3 Pure Apple Themes:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popovers, Retina-smooth splash, and ~9 MB Deep Tray Hibernate.
 
-### SaverPlanet `v2.1.11`
-- **24/7 Eco Power Autopilot & Smart Game Guard:** Automatically reduces idle desktop wattage by 15-30 W while instantly restoring full clocks during fullscreen games and heavy renders.
-- **Tri-Vendor Non-Admin Thermals:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), ACPI/PDH, and NVMe S.M.A.R.T. sensors with zero UAC prompts.
-- **Used-PC Buyer Forensics Studio:** 23 ms Win32 Battery IOCTL wear/cycle count, SMBIOS Type 16/17 soldered vs. socketed RAM slot detection, EDID display panel audit, dead-pixel & 68-key keyboard tests, and offline HTML inspection reports.
-- **Safe Non-Admin Cleanup:** Reclaims temporary caches and manages per-user startup apps without touching protected system files or triggering admin prompts.
+### SaverPlanet `v2.2.0`
+- **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel without touching external monitors, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
+- **4-Tier Live Power & Battery Forecast:** Real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + ACPI battery drain) and unplugged runtime side-by-side vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance.
+- **Tri-Vendor Non-Admin Thermals & Used-PC Forensics:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), 23 ms Battery IOCTL, SMBIOS RAM slot audit, EDID panel check, NVMe S.M.A.R.T., and offline HTML inspection reports.
+- **Safe Non-Admin Cleanup & 3 Pure Apple Themes:** Reclaims temporary caches, maps large folders visually, manages per-user startup apps, and switches cleanly across Liquid Glass, Apple Flat, and Classic.
 
 ## Windows 11 Technical Guides
 
@@ -52,7 +51,7 @@ Compare the output against the checksums above or the live ledger at [https://sm
 - [How to Check If Laptop RAM Is Soldered or Upgradeable on Windows 11](https://smileloveme.net/check-soldered-ram-slots-windows-11/)
 - [Best Free Lightweight 4K Wallpaper Apps for Windows 11 (Low RAM Alternatives)](https://smileloveme.net/best-free-lightweight-wallpaper-apps-windows-11/)
 - [How to Check NVMe SSD Health & Test Fake USB Flash Drives on Windows 11](https://smileloveme.net/check-ssd-health-fake-usb-drive-windows-11/)
-- [Best Free Global FM Radio & Ambient Rain Focus Apps for Windows 11](https://smileloveme.net/best-free-internet-radio-ambient-focus-app-windows-11/)
+- [Best Free Internet Radio & Ambient Rain Focus Apps for Windows 11 (Zero Ads)](https://smileloveme.net/best-free-internet-radio-ambient-focus-app-windows-11/)
 
 ## Support & Feedback
 

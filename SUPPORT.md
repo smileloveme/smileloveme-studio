@@ -1,6 +1,6 @@
 # Support & Frequently Asked Questions
 
-Need help with **Nature21 (`v2.0.17`)** or **SaverPlanet (`v2.1.11`)**?
+Need help with **Nature21 (`v2.0.18`)** or **SaverPlanet (`v2.2.0`)**?
 
 ## Quick Troubleshooting
 

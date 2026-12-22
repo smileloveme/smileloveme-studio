@@ -6,11 +6,16 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.0.17` (Latest)
-- **Full-Surface Apple Light Liquid-Glass Workspace:** Unified frosted glass titlebar, sidebar, banners, and cards with crisp vector SVG icons and `<1 ms` Liquid Glass / Classic header toggle pill.
-- **Hardened Quiet System Tray Startup:** Zero-flash `--minimized` startup and reliable ~9 MB Deep Tray Hibernate.
+### `v2.0.18` (Latest)
+- **Now Showing Multi-Monitor Trail & Ctrl+Alt+F Favorite:** Live active wallpaper bar per monitor, 20-scene Recent trail, and instant favorite from the bar, System Tray, Live Bar, or `Ctrl+Alt+F`.
+- **10,000 Duplicate-Free Persistent Catalog & 1-Click Shuffle View:** Preserves fetched wallpapers across restarts and updates (3-layer Favorites protection + 1-click cache cleanup), removes cross-region Bing & Wallhaven duplicates, fits all 11 categories on 1 clean row, and shuffles a fresh batch to the top in `< 2 ms`.
+- **Headphone-Ready Radio Studio:** True 3-Band Studio EQ on 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake toggle.
+- **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.
 
-### `v2.0.0` – `v2.0.14`
+### `v2.0.15` - `v2.0.17`
+- **Offline Inter ClearType, Smart Screenshot Exclusion & Unified Apple Liquid-Glass Icons:** Native Windows ClearType typography, Snipping Tool/Snipaste/ShareX auto-pause exclusion, WCAG AAA Dark Mode, and ECDSA P-256 signed update verification.
+
+### `v2.0.0` - `v2.0.14`
 - **4K Multi-Monitor Wallpaper Engine:** Curated 4K UHD collections (Bing Daily, Wildlife, Fine Art, Dark OLED, NASA Space, Personal Folders), per-monitor assignment, per-tab auto-shuffle schedules, and adaptive Windows 11 accent tinting.
 - **30,000+ Global FM Radio & Ambient Mixer:** 4 EQ presets, dead-link station checker, weather-matched Zen rain/forest audio, and Windows SMTC lock-screen media controls.
 - **20-20-20 Eye-Care & Pomodoro Focus:** Gentle floating Liquid-Glass Live Bar reminders, 4-7-8 calm breathing, and ~9 MB Deep Tray Hibernate with 0 ms taskbar reopen.
@@ -19,10 +24,13 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.1.11` (Latest)
-- **Native Intel IGCL Non-Admin Thermals (`ControlLib.dll`):** Automatically discovers signed Intel Graphics Control Library from `System32` or active Intel DCH DriverStore packages to monitor Intel Iris Xe, Core Ultra, and Intel Arc GPU temperatures, load, and VRAM with zero UAC prompts.
-- **Monolithic Intel SoC Die Mapping:** Uses hardware integrated-adapter flags to surface shared Intel SoC die temperature cleanly on OEM laptops where ACPI thermal zones are locked, while isolating discrete Intel Arc dGPUs.
-- **Complete Tri-Vendor Non-Admin Coverage:** Unifies NVIDIA, AMD Ryzen/Radeon ADL, Intel IGCL, ACPI/PDH, and NVMe S.M.A.R.T. thermal sensors across modern Windows 10/11 laptops and desktops.
+### `v2.2.0` (Latest)
+- **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (native Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel leaving external monitors untouched, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
+- **Cool-to-Warm 4-Tier Live Power & Battery Forecast:** Side-by-side real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + real ACPI battery drain) and unplugged runtime vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance with 4-tier Eco Score calibration.
+- **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with 0.0 px shift, custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.
+
+### `v2.1.9` - `v2.1.11`
+- **Tri-Vendor Non-Admin Thermals, Always Online Eco & Offline Inter ClearType:** Native Intel IGCL (`ControlLib.dll`), AMD Ryzen APU (`atiadlxx.dll`), NVIDIA (`nvidia-smi`), optional Always Online (Screen Can Sleep), native `powrprof.dll` Never-Sleep preservation, and ECDSA P-256 signed updates.
 
 ### `v2.1.8`
 - **Unified AMD Ryzen APU Shared-Die Telemetry (`atiadlxx.dll`):** Surfaces monolithic AMD Ryzen/Athlon APU die temperature on laptops with locked ACPI zones.
