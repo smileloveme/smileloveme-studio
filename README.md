@@ -32,7 +32,7 @@ Compare the output against the checksums above or the live ledger at [https://sm
 ## Key Highlights
 
 ### Nature21 `v2.0.18`
-- **Now Showing Trail, 1-Click Shuffle & 10K Duplicate-Free Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 deduplicated wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
+- **Now Showing Trail, 1-Click Shuffle & Growing 4K Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 unique 4K wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
 - **Headphone-Ready Radio Studio with True 3-Band EQ:** Real-time Warm Lo-Fi, Deep Bass & Crisp Vocal EQ across 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake mode.
 - **20-20-20 Eye-Care, Pomodoro & 3 Pure Apple Themes:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popovers, Retina-smooth splash, and ~9 MB Deep Tray Hibernate.
 

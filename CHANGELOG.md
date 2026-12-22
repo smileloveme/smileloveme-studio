@@ -8,7 +8,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ### `v2.0.18` (Latest)
 - **Now Showing Multi-Monitor Trail & Ctrl+Alt+F Favorite:** Live active wallpaper bar per monitor, 20-scene Recent trail, and instant favorite from the bar, System Tray, Live Bar, or `Ctrl+Alt+F`.
-- **10,000 Duplicate-Free Persistent Catalog & 1-Click Shuffle View:** Preserves fetched wallpapers across restarts and updates (3-layer Favorites protection + 1-click cache cleanup), removes cross-region Bing & Wallhaven duplicates, fits all 11 categories on 1 clean row, and shuffles a fresh batch to the top in `< 2 ms`.
+- **10,000-Scene Persistent Unique 4K Library & 1-Click Shuffle View:** Preserves fetched wallpapers across restarts and updates (3-layer Favorites protection + 1-click cache cleanup), filters out repeated regional Bing & Wallhaven entries, fits all 11 categories on 1 clean row, and shuffles a fresh batch to the top in `< 2 ms`.
 - **Headphone-Ready Radio Studio:** True 3-Band Studio EQ on 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake toggle.
 - **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.
 
