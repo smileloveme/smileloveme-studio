@@ -6,7 +6,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.0.18` (Latest)
+### `v2.0.19` (Latest)
 - **Now Showing Multi-Monitor Trail & Ctrl+Alt+F Favorite:** Live active wallpaper bar per monitor, 20-scene Recent trail, and instant favorite from the bar, System Tray, Live Bar, or `Ctrl+Alt+F`.
 - **10,000-Scene Persistent Unique 4K Library & 1-Click Shuffle View:** Preserves fetched wallpapers across restarts and updates (3-layer Favorites protection + 1-click cache cleanup), filters out repeated regional Bing & Wallhaven entries, fits all 11 categories on 1 clean row, and shuffles a fresh batch to the top in `< 2 ms`.
 - **Headphone-Ready Radio Studio:** True 3-Band Studio EQ on 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake toggle.
@@ -24,7 +24,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.2.0` (Latest)
+### `v2.2.1` (Latest)
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (native Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel leaving external monitors untouched, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
 - **Cool-to-Warm 4-Tier Live Power & Battery Forecast:** Side-by-side real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + real ACPI battery drain) and unplugged runtime vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance with 4-tier Eco Score calibration.
 - **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with 0.0 px shift, custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.

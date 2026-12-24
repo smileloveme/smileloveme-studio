@@ -8,8 +8,8 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.0.18` | `50.15 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `0a7cf4da2d859f4892c3a6c11e93957fe77a3a289bc9b0718a30f81b5f3f5477` |
-| **SaverPlanet** | `v2.2.0` | `50.64 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `4e901902d2542c22d3e530ff62329059049096245bbb2925386681719395d864` |
+| **Nature21** | `v2.0.19` | `50.15 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `7c48ada09ee5fb5b53f519e11154e113cc61cf3e59fc531bf9c49caadbce4900` |
+| **SaverPlanet** | `v2.2.1` | `50.63 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
@@ -23,20 +23,20 @@ scoop install nature21 saverplanet
 ## Verify Installer SHA-256 on Windows
 
 ```powershell
-Get-FileHash .\Nature21-2.0.18-Desktop-Win64-Setup.zip -Algorithm SHA256
-Get-FileHash .\SaverPlanet-2.2.0-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\Nature21-2.0.19-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
 Compare the output against the checksums above or the live ledger at [https://smileloveme.net/app-releases/](https://smileloveme.net/app-releases/).
 
 ## Key Highlights
 
-### Nature21 `v2.0.18`
+### Nature21 `v2.0.19`
 - **Now Showing Trail, 1-Click Shuffle & Growing 4K Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 unique 4K wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
 - **Headphone-Ready Radio Studio with True 3-Band EQ:** Real-time Warm Lo-Fi, Deep Bass & Crisp Vocal EQ across 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake mode.
 - **20-20-20 Eye-Care, Pomodoro & 3 Pure Apple Themes:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popovers, Retina-smooth splash, and ~9 MB Deep Tray Hibernate.
 
-### SaverPlanet `v2.2.0`
+### SaverPlanet `v2.2.1`
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel without touching external monitors, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
 - **4-Tier Live Power & Battery Forecast:** Real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + ACPI battery drain) and unplugged runtime side-by-side vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance.
 - **Tri-Vendor Non-Admin Thermals & Used-PC Forensics:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), 23 ms Battery IOCTL, SMBIOS RAM slot audit, EDID panel check, NVMe S.M.A.R.T., and offline HTML inspection reports.
