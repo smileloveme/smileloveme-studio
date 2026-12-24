@@ -8,7 +8,7 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.0.19` | `50.15 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `7c48ada09ee5fb5b53f519e11154e113cc61cf3e59fc531bf9c49caadbce4900` |
+| **Nature21** | `v2.0.20` | `50.16 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `0e4f1c62f1b02e3b190ada58b955a9ba863f614c416ecc489b18a9b47ff69642` |
 | **SaverPlanet** | `v2.2.1` | `50.63 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
@@ -23,7 +23,7 @@ scoop install nature21 saverplanet
 ## Verify Installer SHA-256 on Windows
 
 ```powershell
-Get-FileHash .\Nature21-2.0.19-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\Nature21-2.0.20-Desktop-Win64-Setup.zip -Algorithm SHA256
 Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
@@ -31,7 +31,7 @@ Compare the output against the checksums above or the live ledger at [https://sm
 
 ## Key Highlights
 
-### Nature21 `v2.0.19`
+### Nature21 `v2.0.20`
 - **Now Showing Trail, 1-Click Shuffle & Growing 4K Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 unique 4K wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
 - **Headphone-Ready Radio Studio with True 3-Band EQ:** Real-time Warm Lo-Fi, Deep Bass & Crisp Vocal EQ across 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake mode.
 - **20-20-20 Eye-Care, Pomodoro & 3 Pure Apple Themes:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popovers, Retina-smooth splash, and ~9 MB Deep Tray Hibernate.
