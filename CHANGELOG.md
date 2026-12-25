@@ -6,11 +6,14 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.0.20` (Latest)
-- **Now Showing Multi-Monitor Trail & Ctrl+Alt+F Favorite:** Live active wallpaper bar per monitor, 20-scene Recent trail, and instant favorite from the bar, System Tray, Live Bar, or `Ctrl+Alt+F`.
-- **10,000-Scene Persistent Unique 4K Library & 1-Click Shuffle View:** Preserves fetched wallpapers across restarts and updates (3-layer Favorites protection + 1-click cache cleanup), filters out repeated regional Bing & Wallhaven entries, fits all 11 categories on 1 clean row, and shuffles a fresh batch to the top in `< 2 ms`.
-- **Headphone-Ready Radio Studio:** True 3-Band Studio EQ on 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake toggle.
-- **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.
+### `v2.1.0` (Latest)
+- **Zen Podcasts Studio (2M+ Free Shows, Global + 15-Country Charts & Custom RSS):** Built-in zero-login RSS podcast player inside Zen Music with 21 verified curated shows, Apple iTunes 2M+ search, localized Top 25 Country Charts (Global, Vietnam, US, UK, Japan, South Korea, Singapore, Germany, France & more), and custom RSS feed support.
+- **Seekable 206 Media Proxy, Web Audio Smart Silence Trim & Crisp Vocal EQ:** Instant byte-range scrubbing (`-15s/+30s`), `0.8x-2.0x` pitch-preserved playback speed, real-time Web Audio `AnalyserNode` Smart Silence Trim with saved-time counter, 3-Band Studio EQ, and Ambient Rain layering.
+- **Up Next Queue, Continue Listening, Auto-Mark Played & 1-Click OPML 2.0:** Queue episodes to auto-play next, auto-save resume positions every 5s, automatically mark completed episodes Played, and migrate seamlessly from Pocket Casts, Apple Podcasts, or Overcast via 1-click OPML Import/Export.
+- **Instant-Start MSE Live Radio & 24/7 Crash Shield:** Builds on v2.0.20's ~1s MSE live radio engine, zero-401 auth popup guard, 24/7 Clock-Fault & Crash Shield, Now Showing 10K 4K library, headphone keys, and 3 pure Apple themes.
+
+### `v2.0.18` - `v2.0.20`
+- **Instant-Start MSE Live Radio, 24/7 Clock-Fault Shield & 10K 4K Library:** ~1s MediaSource radio start with MP3 frame-sync & zero third-party login popups, `SafeClock` + `AppCrashShield`, Now Showing bar, 1-click Shuffle View, headphone media keys, Zen Awake, and Apple Flat theme.
 
 ### `v2.0.15` - `v2.0.17`
 - **Offline Inter ClearType, Smart Screenshot Exclusion & Unified Apple Liquid-Glass Icons:** Native Windows ClearType typography, Snipping Tool/Snipaste/ShareX auto-pause exclusion, WCAG AAA Dark Mode, and ECDSA P-256 signed update verification.

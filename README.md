@@ -8,7 +8,7 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.0.20` | `50.16 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `0e4f1c62f1b02e3b190ada58b955a9ba863f614c416ecc489b18a9b47ff69642` |
+| **Nature21** | `v2.1.0` | `50.25 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `e0567bcdedb8c5823503f517530a55a3753ccab1cf4599ebcabdd690091bad33` |
 | **SaverPlanet** | `v2.2.1` | `50.63 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
@@ -23,7 +23,7 @@ scoop install nature21 saverplanet
 ## Verify Installer SHA-256 on Windows
 
 ```powershell
-Get-FileHash .\Nature21-2.0.20-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\Nature21-2.1.0-Desktop-Win64-Setup.zip -Algorithm SHA256
 Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
@@ -31,10 +31,10 @@ Compare the output against the checksums above or the live ledger at [https://sm
 
 ## Key Highlights
 
-### Nature21 `v2.0.20`
-- **Now Showing Trail, 1-Click Shuffle & Growing 4K Library:** Always see the active 4K wallpaper on each monitor, revisit 20 recent scenes, favorite anywhere with `Ctrl+Alt+F`, keep up to 10,000 unique 4K wallpapers across updates, and deal a fresh batch straight to the top in `< 2 ms`.
-- **Headphone-Ready Radio Studio with True 3-Band EQ:** Real-time Warm Lo-Fi, Deep Bass & Crisp Vocal EQ across 100% of live FM stations, Bluetooth/wired headphone media controls, Pinned Favorites playlist navigation, and tab-scoped Zen Awake mode.
-- **20-20-20 Eye-Care, Pomodoro & 3 Pure Apple Themes:** Liquid Glass, Apple Flat (Light & Dark), and Classic with custom Apple popovers, Retina-smooth splash, and ~9 MB Deep Tray Hibernate.
+### Nature21 `v2.1.0`
+- **Zen Podcasts Studio (2M+ Free Shows, Country Filter, Silence Trim, Up Next & OPML):** Stream 2,000,000+ free RSS podcasts with Global + 15-Country Top Charts (Vietnam, US, UK, Japan & more), instant HTTP 206 byte-range seeking (`-15s/+30s`), `0.8x-2.0x` pitch-preserved speed, Web Audio Smart Silence Trim, Up Next queue with Auto-Mark Played, 1-click OPML 2.0 Import/Export (Pocket Casts & Apple Podcasts compatible), Crisp Vocal 3-Band EQ & Ambient Rain layering.
+- **Instant-Start MSE Live Radio & Headphone Studio:** Low-latency ~1s MediaSource live radio across 30,000+ FM stations with true 3-Band Studio EQ, zero third-party login popups, headphone media controls, and tab-scoped Zen Awake mode.
+- **Now Showing 10K 4K Library, Eye Care & 3 Pure Apple Themes:** Always see active 4K wallpapers per monitor, revisit 20 recent scenes, favorite via `Ctrl+Alt+F`, switch Liquid Glass / Apple Flat / Classic cleanly, and sleep at ~9 MB in System Tray.
 
 ### SaverPlanet `v2.2.1`
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel without touching external monitors, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
