@@ -8,7 +8,7 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
-| **Nature21** | `v2.1.0` | `50.25 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `ddf8e46258ed0ab0fbc2aeb34d4ae3a6ba9caa41c9094602ee43ce10123d883f` |
+| **Nature21** | `v2.1.0` | `50.26 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `b88335de4bf2e7edfc5dbb4c78e3e516303e5c662dd58bc67ef6a9a2d50b8885` |
 | **SaverPlanet** | `v2.2.1` | `50.63 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
