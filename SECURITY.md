@@ -18,7 +18,7 @@ Both **Nature21** and **SaverPlanet** are engineered strictly in Windows user mo
 
 ```powershell
 Get-FileHash .\Nature21-2.1.0-Desktop-Win64-Setup.zip -Algorithm SHA256
-# Expected: e0567bcdedb8c5823503f517530a55a3753ccab1cf4599ebcabdd690091bad33
+# Expected: aceb2c8165c628d0258a168c36f709029ca14936c5798442e3b8a3f8ac10104e
 
 Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
 # Expected: c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19
