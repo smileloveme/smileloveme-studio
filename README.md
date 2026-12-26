@@ -9,7 +9,7 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 | Application | Version | Size | Direct Download (Always Latest) | SHA-256 Checksum |
 |---|---|---|---|---|
 | **Nature21** | `v2.1.0` | `50.27 MB` | [Download Nature21](https://smileloveme.net/get/nature21/) | `8cd1640f70107618a2b872c74b0208f30adfa0479b8f993db5d893ae357e68d9` |
-| **SaverPlanet** | `v2.2.1` | `50.63 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19` |
+| **SaverPlanet** | `v2.2.2` | `50.70 MB` | [Download SaverPlanet](https://smileloveme.net/get/saverplanet/) | `ef9efcfc1061577820e8c174a669593295482565ab4b4ea945cd02c0c9956309` |
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
@@ -24,7 +24,7 @@ scoop install nature21 saverplanet
 
 ```powershell
 Get-FileHash .\Nature21-2.1.0-Desktop-Win64-Setup.zip -Algorithm SHA256
-Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
+Get-FileHash .\SaverPlanet-2.2.2-Desktop-Win64-Setup.zip -Algorithm SHA256
 ```
 
 Compare the output against the checksums above or the live ledger at [https://smileloveme.net/app-releases/](https://smileloveme.net/app-releases/).
@@ -36,7 +36,7 @@ Compare the output against the checksums above or the live ledger at [https://sm
 - **Instant-Start MSE Live Radio & Headphone Studio:** Low-latency ~1s MediaSource live radio across 30,000+ FM stations with true 3-Band Studio EQ, zero third-party login popups, headphone media controls, and tab-scoped Zen Awake mode.
 - **Now Showing 10K 4K Library, Eye Care & 3 Pure Apple Themes:** Always see active 4K wallpapers per monitor, revisit 20 recent scenes, favorite via `Ctrl+Alt+F`, switch Liquid Glass / Apple Flat / Classic cleanly, and sleep at ~9 MB in System Tray.
 
-### SaverPlanet `v2.2.1`
+### SaverPlanet `v2.2.2`
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel without touching external monitors, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
 - **4-Tier Live Power & Battery Forecast:** Real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + ACPI battery drain) and unplugged runtime side-by-side vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance.
 - **Tri-Vendor Non-Admin Thermals & Used-PC Forensics:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), 23 ms Battery IOCTL, SMBIOS RAM slot audit, EDID panel check, NVMe S.M.A.R.T., and offline HTML inspection reports.

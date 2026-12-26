@@ -5,7 +5,7 @@
 | Application | Current Supported Version | Status |
 |---|---|---|
 | **Nature21** | `v2.1.0` | Supported (Windows 10 & 11 x64) |
-| **SaverPlanet** | `v2.2.1` | Supported (Windows 10 & 11 x64) |
+| **SaverPlanet** | `v2.2.2` | Supported (Windows 10 & 11 x64) |
 
 ## Zero-Admin & Zero-Kernel-Driver Architecture
 
@@ -20,8 +20,8 @@ Both **Nature21** and **SaverPlanet** are engineered strictly in Windows user mo
 Get-FileHash .\Nature21-2.1.0-Desktop-Win64-Setup.zip -Algorithm SHA256
 # Expected: 8cd1640f70107618a2b872c74b0208f30adfa0479b8f993db5d893ae357e68d9
 
-Get-FileHash .\SaverPlanet-2.2.1-Desktop-Win64-Setup.zip -Algorithm SHA256
-# Expected: c95cf3abcf0c10971f8039f5cb4f0d60dd4a4c486c38a889ddfb63e610427c19
+Get-FileHash .\SaverPlanet-2.2.2-Desktop-Win64-Setup.zip -Algorithm SHA256
+# Expected: ef9efcfc1061577820e8c174a669593295482565ab4b4ea945cd02c0c9956309
 ```
 
 ## Reporting a Security Concern

@@ -27,10 +27,13 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.2.1` (Latest)
-- **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (native Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel leaving external monitors untouched, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
-- **Cool-to-Warm 4-Tier Live Power & Battery Forecast:** Side-by-side real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + real ACPI battery drain) and unplugged runtime vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance with 4-tier Eco Score calibration.
-- **3 Pure Apple Themes & 60 FPS Zero-Drift Windowing:** Liquid Glass, Apple Flat (Light & Dark), and Classic with 0.0 px shift, custom Apple popover menus, Retina-smooth splash screen, and exact window bounds restore.
+### `v2.2.2` (Latest)
+- **True Headless 24/7 Mini-UPS Survival & 2-Way RDP Auto-Thaw:** Opt-in idle desktop app Freeze/Thaw on power loss (zero kills, zero lost tabs; protects Remote Desktop, messaging & services), instant auto-thaw on RDP connect & smooth re-freeze after disconnect, 10s RDP lock-screen display standby, 1:1 multi-monitor & secondary-window restore on AC, and Smart S3 Sleep Anti-Cold-Shutdown Guard.
+- **Smart Hybrid Dual-GPU Guard (Win32 CCD):** Detects physical display-to-GPU wiring automatically — keeps external monitors wired to NVIDIA/AMD on dGPU (zero 99% iGPU saturation) and only offers lightweight tray/chat app offload on internal iGPU laptop screens.
+- **Instant `<1 ms` Anti-Ping-Pong Power Switching & 4-Layer Zero-Data-Loss Settings:** Native `powrprof.dll` plan switching, no-op active-scheme skip, 90s/120s hysteresis cooldowns on AC, atomic `WriteThrough` settings + pre-update backups, and unified 4-tier wattage & battery forecasting.
+
+### `v2.2.0` – `v2.2.1`
+- **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin) & 24/7 RTC Crash Shield:** 5 safe OS battery levers, Cool-to-Warm 4-Tier Live Power & Battery Forecast, monotonic 64-bit telemetry ticks immune to CMOS/clock jumps, and 3 pure Apple themes (`Liquid Glass`, `Apple Flat`, `Classic`).
 
 ### `v2.1.9` - `v2.1.11`
 - **Tri-Vendor Non-Admin Thermals, Always Online Eco & Offline Inter ClearType:** Native Intel IGCL (`ControlLib.dll`), AMD Ryzen APU (`atiadlxx.dll`), NVIDIA (`nvidia-smi`), optional Always Online (Screen Can Sleep), native `powrprof.dll` Never-Sleep preservation, and ECDSA P-256 signed updates.
