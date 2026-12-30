@@ -13,9 +13,13 @@ Official distribution, SHA-256 verification ledger, and documentation hub for **
 
 Mirrored installers are also attached directly to [GitHub Releases](https://github.com/smileloveme/smileloveme-studio/releases) and indexed in our official Scoop bucket ([`scoop-smileloveme`](https://github.com/smileloveme/scoop-smileloveme)).
 
-## Install via Scoop
+## Install via Microsoft WinGet or Scoop
 
 ```powershell
+# Microsoft WinGet (Official Live)
+winget install SmileLoveMe.SaverPlanet
+
+# Official Scoop Bucket (Both Apps)
 scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
 ```
