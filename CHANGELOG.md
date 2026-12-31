@@ -6,11 +6,11 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.1.1` (Latest)
-- **Zen Podcasts Studio (2M+ Free Shows, Global + 15-Country Charts & Custom RSS):** Built-in zero-login RSS podcast player inside Zen Music with 21 verified curated shows, Apple iTunes 2M+ search, localized Top 25 Country Charts (Global, Vietnam, US, UK, Japan, South Korea, Singapore, Germany, France & more), and custom RSS feed support.
-- **Seekable 206 Media Proxy, Web Audio Smart Silence Trim & Crisp Vocal EQ:** Instant byte-range scrubbing (`-15s/+30s`), `0.8x-2.0x` pitch-preserved playback speed, real-time Web Audio `AnalyserNode` Smart Silence Trim with saved-time counter, 3-Band Studio EQ, and Ambient Rain layering.
-- **Up Next Queue, Continue Listening, Auto-Mark Played & 1-Click OPML 2.0:** Queue episodes to auto-play next, auto-save resume positions every 5s, automatically mark completed episodes Played, and migrate seamlessly from Pocket Casts, Apple Podcasts, or Overcast via 1-click OPML Import/Export.
-- **Instant-Start MSE Live Radio & 24/7 Crash Shield:** Builds on v2.0.20's ~1s MSE live radio engine, zero-401 auth popup guard, 24/7 Clock-Fault & Crash Shield, Now Showing 10K 4K library, headphone keys, and 3 pure Apple themes.
+### `v2.1.2` (Latest)
+- **True 0 ms Tray Reopen & Zero Blank-Screen Splash:** Keeps WebView2 warm at ~0% idle CPU when Deep Tray Hibernate is Off (instant `<16 ms` reopen from System Tray), while cold launches always keep the branded splash screen until the first visible frame paints (zero blank white flash).
+- **Crisp Apple Flat Toggle Switches & 520 ms Active-Tab Smooth Scroll:** High-contrast solid Emerald `#10b981` active switches across Light & Dark Apple Flat modes, plus Apple-style `520 ms` smooth scroll-to-top when clicking the active sidebar tab (preserves filters & cancels instantly on wheel/key).
+- **Zen Podcasts Studio (2M+ Free Shows, Global + 15-Country Charts & Custom RSS):** Built-in zero-login RSS podcast player inside Zen Music with 21 verified curated shows, Apple iTunes 2M+ search, localized Top 25 Country Charts, HTTP 206 seeking (`-15s/+30s`, `0.8x-2.0x`), Web Audio Smart Silence Trim, Up Next queue, 1-click OPML 2.0 Import/Export, 3-Band EQ, and System Tray controls.
+- **Instant-Start MSE Live Radio & 24/7 Crash Shield:** ~1s MSE live radio engine, zero-401 auth popup guard, 24/7 Clock-Fault & Crash Shield, Now Showing 10K 4K library, headphone keys, and 3 pure Apple themes.
 
 ### `v2.0.18` - `v2.0.20`
 - **Instant-Start MSE Live Radio, 24/7 Clock-Fault Shield & 10K 4K Library:** ~1s MediaSource radio start with MP3 frame-sync & zero third-party login popups, `SafeClock` + `AppCrashShield`, Now Showing bar, 1-click Shuffle View, headphone media keys, Zen Awake, and Apple Flat theme.
@@ -27,10 +27,11 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.2.3` (Latest)
+### `v2.2.4` (Latest)
+- **True 0 ms Tray Reopen & Zero Blank-Screen Splash:** Keeps the Eco Dashboard warm in System Tray at ~0% idle CPU when Deep Tray Hibernate is Off (instant `<16 ms` reopen), while cold launches always keep the branded splash screen until the first visible frame paints (zero blank white flash).
+- **Crisp Apple Flat Toggle Switches & 520 ms Active-Tab Smooth Scroll:** High-contrast solid Apple Blue `#007AFF` / `#0ea5e9` active switches across Light & Dark Apple Flat modes, plus Apple-style `520 ms` smooth scroll-to-top when clicking the active sidebar tab (zero reload, cancels instantly on wheel/key).
 - **True Headless 24/7 Mini-UPS Survival & 2-Way RDP Auto-Thaw:** Opt-in idle desktop app Freeze/Thaw on power loss (zero kills, zero lost tabs; protects Remote Desktop, messaging & services), instant auto-thaw on RDP connect & smooth re-freeze after disconnect, 10s RDP lock-screen display standby, 1:1 multi-monitor & secondary-window restore on AC, and Smart S3 Sleep Anti-Cold-Shutdown Guard.
-- **Smart Hybrid Dual-GPU Guard (Win32 CCD):** Detects physical display-to-GPU wiring automatically — keeps external monitors wired to NVIDIA/AMD on dGPU (zero 99% iGPU saturation) and only offers lightweight tray/chat app offload on internal iGPU laptop screens.
-- **Instant `<1 ms` Anti-Ping-Pong Power Switching & 4-Layer Zero-Data-Loss Settings:** Native `powrprof.dll` plan switching, no-op active-scheme skip, 90s/120s hysteresis cooldowns on AC, atomic `WriteThrough` settings + pre-update backups, and unified 4-tier wattage & battery forecasting.
+- **Smart Hybrid Dual-GPU Guard (Win32 CCD), `<1 ms` Anti-Ping-Pong Switching & 4-Layer Zero-Data-Loss Settings:** Protects external dGPU monitors automatically, eliminates AC power-plan ping-pong, and preserves 100% of profiles and 30-day trends across updates.
 
 ### `v2.2.0` – `v2.2.1`
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin) & 24/7 RTC Crash Shield:** 5 safe OS battery levers, Cool-to-Warm 4-Tier Live Power & Battery Forecast, monotonic 64-bit telemetry ticks immune to CMOS/clock jumps, and 3 pure Apple themes (`Liquid Glass`, `Apple Flat`, `Classic`).
