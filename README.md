@@ -1,4 +1,4 @@
-<p align="center"><a href="https://smileloveme.net/"><img src="./assets/studio-hero-banner.png?v=3" alt="SmileLoveMe Studio" width="100%" /></a></p>
+<p align="center"><a href="https://smileloveme.net/"><img src="./assets/studio-hero-banner.png?v=4" alt="SmileLoveMe Studio" width="100%" /></a></p>
 
 # SmileLoveMe Studio — Official Windows Release Hub
 
@@ -36,15 +36,15 @@ Compare the output against the checksums above or the live ledger at [https://sm
 ## Key Highlights
 
 ### Nature21 `v2.1.2`
-- **Zen Podcasts Studio (2M+ Free Shows, Country Filter, Silence Trim, Up Next & OPML):** Stream 2,000,000+ free RSS podcasts with Global + 15-Country Top Charts (Vietnam, US, UK, Japan & more), instant HTTP 206 byte-range seeking (`-15s/+30s`), `0.8x-2.0x` pitch-preserved speed, Web Audio Smart Silence Trim, Up Next queue with Auto-Mark Played, 1-click OPML 2.0 Import/Export (Pocket Casts & Apple Podcasts compatible), Crisp Vocal 3-Band EQ & Ambient Rain layering.
+- **Zen Podcasts Studio (2M+ Free Shows, Country Filter, Silence Trim, Up Next & OPML):** Stream 2,000,000+ free RSS podcasts with Global + 15-Country Top Charts (Vietnam, US, UK, Japan & more), instant HTTP 206 byte-range seeking (`-15s/+30s`), `0.8x-2.0x` pitch-preserved speed, Web Audio Smart Silence Trim, Up Next queue with Auto-Mark Played, 1-click OPML 2.0 Import/Export (standard podcast app compatible), Crisp Vocal 3-Band EQ & Ambient Rain layering.
 - **Instant-Start MSE Live Radio & Headphone Studio:** Low-latency ~1s MediaSource live radio across 30,000+ FM stations with true 3-Band Studio EQ, zero third-party login popups, headphone media controls, and tab-scoped Zen Awake mode.
-- **Now Showing 10K 4K Library, Eye Care & 3 Pure Apple Themes:** Always see active 4K wallpapers per monitor, revisit 20 recent scenes, favorite via `Ctrl+Alt+F`, switch Liquid Glass / Apple Flat / Classic cleanly, and sleep at ~9 MB in System Tray.
+- **Now Showing 10K 4K Library, Eye Care & 3 Pure Desktop Themes:** Always see active 4K wallpapers per monitor, revisit 20 recent scenes, favorite via `Ctrl+Alt+F`, switch Liquid Glass / Solid Flat UI / Classic cleanly, and sleep at ~9 MB in System Tray.
 
 ### SaverPlanet `v2.2.4`
 - **Max Survival Mode (Up to 2.5x Unplugged Battery, Zero Admin):** 5 safe OS battery levers (Energy Saver, efficiency-core scheduling, automatic 60 Hz internal panel without touching external monitors, low-power visuals, 2-stage adaptive CPU cap + EcoQoS) with 4-layer Zero-Stuck AC-safe restore and a 24/7 Headless Remote Mini UPS preset triggering immediately on power loss.
 - **4-Tier Live Power & Battery Forecast:** Real multi-component wattage (CPU + GPU P-State + Board/RAM/SSD + ACPI battery drain) and unplugged runtime side-by-side vs. Windows default across Max Survival, Eco Mode, Balanced, and Max Performance.
 - **Tri-Vendor Non-Admin Thermals & Used-PC Forensics:** Live NVIDIA (`nvidia-smi`), AMD Ryzen/Radeon APU (`atiadlxx.dll`), Intel Iris Xe/Arc/Core Ultra (`ControlLib.dll`), 23 ms Battery IOCTL, SMBIOS RAM slot audit, EDID panel check, NVMe S.M.A.R.T., and offline HTML inspection reports.
-- **Safe Non-Admin Cleanup & 3 Pure Apple Themes:** Reclaims temporary caches, maps large folders visually, manages per-user startup apps, and switches cleanly across Liquid Glass, Apple Flat, and Classic.
+- **Safe Non-Admin Cleanup & 3 Pure Desktop Themes:** Reclaims temporary caches, maps large folders visually, manages per-user startup apps, and switches cleanly across Liquid Glass, Solid Flat UI, and Classic.
 
 ## Windows 11 Technical Guides
 
