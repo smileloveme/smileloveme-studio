@@ -6,7 +6,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.1.0` (Latest)
+### `v2.1.1` (Latest)
 - **Zen Podcasts Studio (2M+ Free Shows, Global + 15-Country Charts & Custom RSS):** Built-in zero-login RSS podcast player inside Zen Music with 21 verified curated shows, Apple iTunes 2M+ search, localized Top 25 Country Charts (Global, Vietnam, US, UK, Japan, South Korea, Singapore, Germany, France & more), and custom RSS feed support.
 - **Seekable 206 Media Proxy, Web Audio Smart Silence Trim & Crisp Vocal EQ:** Instant byte-range scrubbing (`-15s/+30s`), `0.8x-2.0x` pitch-preserved playback speed, real-time Web Audio `AnalyserNode` Smart Silence Trim with saved-time counter, 3-Band Studio EQ, and Ambient Rain layering.
 - **Up Next Queue, Continue Listening, Auto-Mark Played & 1-Click OPML 2.0:** Queue episodes to auto-play next, auto-save resume positions every 5s, automatically mark completed episodes Played, and migrate seamlessly from Pocket Casts, Apple Podcasts, or Overcast via 1-click OPML Import/Export.
@@ -27,7 +27,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.2.2` (Latest)
+### `v2.2.3` (Latest)
 - **True Headless 24/7 Mini-UPS Survival & 2-Way RDP Auto-Thaw:** Opt-in idle desktop app Freeze/Thaw on power loss (zero kills, zero lost tabs; protects Remote Desktop, messaging & services), instant auto-thaw on RDP connect & smooth re-freeze after disconnect, 10s RDP lock-screen display standby, 1:1 multi-monitor & secondary-window restore on AC, and Smart S3 Sleep Anti-Cold-Shutdown Guard.
 - **Smart Hybrid Dual-GPU Guard (Win32 CCD):** Detects physical display-to-GPU wiring automatically — keeps external monitors wired to NVIDIA/AMD on dGPU (zero 99% iGPU saturation) and only offers lightweight tray/chat app offload on internal iGPU laptop screens.
 - **Instant `<1 ms` Anti-Ping-Pong Power Switching & 4-Layer Zero-Data-Loss Settings:** Native `powrprof.dll` plan switching, no-op active-scheme skip, 90s/120s hysteresis cooldowns on AC, atomic `WriteThrough` settings + pre-update backups, and unified 4-tier wattage & battery forecasting.
