@@ -1,4 +1,4 @@
-<p align="center"><a href="https://smileloveme.net/"><img src="./assets/studio-hero-banner.png?v=4" alt="SmileLoveMe Studio" width="100%" /></a></p>
+<p align="center"><a href="https://smileloveme.net/"><img src="./assets/studio-hero-banner.png?v=5" alt="SmileLoveMe Studio" width="100%" /></a></p>
 
 # SmileLoveMe Studio — Official Windows Release Hub
 
