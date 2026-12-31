@@ -6,7 +6,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## Nature21
 
-### `v2.1.2` (Latest)
+### `v2.1.3` (Latest)
 - **True 0 ms Tray Reopen & Zero Blank-Screen Splash:** Keeps WebView2 warm at ~0% idle CPU when Deep Tray Hibernate is Off (instant `<16 ms` reopen from System Tray), while cold launches always keep the branded splash screen until the first visible frame paints (zero blank white flash).
 - **Crisp Solid Flat UI Toggle Switches & 520 ms Active-Tab Smooth Scroll:** High-contrast solid Emerald `#10b981` active switches across Light & Dark Solid Flat modes, plus smooth `520 ms` scroll-to-top when clicking the active sidebar tab (preserves filters & cancels instantly on wheel/key).
 - **Zen Podcasts Studio (2M+ Free Shows, Global + 15-Country Charts & Custom RSS):** Built-in zero-login RSS podcast player inside Zen Music with 21 verified curated shows, 2M+ public podcast directory search, localized Top 25 Country Charts, HTTP 206 seeking (`-15s/+30s`, `0.8x-2.0x`), Web Audio Smart Silence Trim, Up Next queue, 1-click OPML 2.0 Import/Export, 3-Band EQ, and System Tray controls.
@@ -27,7 +27,7 @@ Complete release history for **Nature21** and **SaverPlanet** on Windows 10 & 11
 
 ## SaverPlanet
 
-### `v2.2.4` (Latest)
+### `v2.2.5` (Latest)
 - **True 0 ms Tray Reopen & Zero Blank-Screen Splash:** Keeps the Eco Dashboard warm in System Tray at ~0% idle CPU when Deep Tray Hibernate is Off (instant `<16 ms` reopen), while cold launches always keep the branded splash screen until the first visible frame paints (zero blank white flash).
 - **Crisp Solid Flat UI Toggle Switches & 520 ms Active-Tab Smooth Scroll:** High-contrast solid Sky Blue `#007AFF` / `#0ea5e9` active switches across Light & Dark Solid Flat modes, plus smooth `520 ms` scroll-to-top when clicking the active sidebar tab (zero reload, cancels instantly on wheel/key).
 - **True Headless 24/7 Mini-UPS Survival & 2-Way RDP Auto-Thaw:** Opt-in idle desktop app Freeze/Thaw on power loss (zero kills, zero lost tabs; protects Remote Desktop, messaging & services), instant auto-thaw on RDP connect & smooth re-freeze after disconnect, 10s RDP lock-screen display standby, 1:1 multi-monitor & secondary-window restore on AC, and Smart S3 Sleep Anti-Cold-Shutdown Guard.
