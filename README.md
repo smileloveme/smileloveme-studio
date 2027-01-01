@@ -16,10 +16,11 @@ Mirrored installers are also attached directly to [GitHub Releases](https://gith
 ## Install via Microsoft WinGet or Scoop
 
 ```powershell
-# Microsoft WinGet (Official Live)
+# Microsoft WinGet (Official)
+winget install SmileLoveMe.Nature21
 winget install SmileLoveMe.SaverPlanet
 
-# Official Scoop Bucket (Both Apps)
+# Official Scoop Bucket
 scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
 ```
